@@ -257,6 +257,12 @@
   .offer p{color:var(--muted);font-size:0.92rem;flex-grow:1;}
   .offer a.cta-link{color:var(--accent);font-size:0.88rem;display:inline-flex;align-items:center;gap:6px;}
   .offer a.cta-link:hover{gap:10px;}
+  .li-consent{border:1px solid var(--line);background:var(--bg-panel);padding:28px;max-width:720px;display:flex;gap:24px;align-items:center;flex-wrap:wrap;border-radius:var(--radius);}
+  .li-consent p{flex:1 1 320px;color:var(--muted);font-size:0.92rem;margin:0;}
+  .li-consent a{color:var(--accent);}
+  .li-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:24px;align-items:start;}
+  .li-grid iframe{width:100%;height:560px;border:1px solid var(--line);border-radius:var(--radius);background:#fff;}
+  .li-all{display:inline-block;margin-top:32px;color:var(--accent);font-size:0.9rem;}
 
   /* CONTATTO */
   .contact-grid{display:grid;grid-template-columns:0.9fr 1.1fr;gap:64px;}
@@ -434,6 +440,7 @@
       <a href="#credibilita">Percorso</a>
       <a href="#formazione">Formazione</a>
       <a href="#imprenditori">Per imprenditori</a>
+      <a href="#linkedin">Post</a>
       <a href="#contatto" class="nav-cta">Contattami</a>
     </div>
   </nav>
@@ -445,7 +452,7 @@
   <section class="hero">
     <div class="wrap hero-grid">
       <div>
-        <p class="eyebrow mono">CEO MAXFONE · EX VP CONFINDUSTRIA PICCOLA INDUSTRIA</p>
+        <p class="eyebrow mono">CEO MAXFONE · SOUNDING BOARD AI CONFINDUSTRIA</p>
         <h1>Trasformo i dati delle imprese manifatturiere in <em>decisioni</em>, non in dashboard.</h1>
         <p class="lead">Sono Paolo Errico. Da oltre quindici anni costruisco infrastrutture di Big Data, IoT e Intelligenza Artificiale per le PMI italiane. Oggi metto la stessa esperienza a disposizione di chi guida un'impresa e deve decidere come affrontare la trasformazione digitale.</p>
         <div class="hero-ctas">
@@ -471,7 +478,7 @@
         <p class="avatar-tag mono"><span>Paolo Errico</span><span>Verona, IT</span></p>
         <div class="facts">
           <div class="fact"><span class="k mono">Ruolo</span><span>CEO &amp; Founder</span></div>
-          <div class="fact"><span class="k mono">Istituzionale</span><span>Ex VP Naz. Piccola Industria (2021–2025)</span></div>
+          <div class="fact"><span class="k mono">Istituzionale</span><span>Sounding Board AI, Confindustria</span></div>
           <div class="fact"><span class="k mono">Azienda</span><span>Maxfone srl</span></div>
           <div class="fact"><span class="k mono">Sede</span><span>Verona, Lago di Garda</span></div>
           <div class="fact"><span class="k mono">Settore</span><span>Big Data · IoT · AI</span></div>
@@ -481,7 +488,7 @@
         <p class="eyebrow mono">CHI SONO</p>
         <h2>Costruisco sistemi, prima ancora di vendere applicazioni.</h2>
         <p>La mia storia nel tech parte nel 1989, tra vendite e marketing in ambito telecomunicazioni. Nel 1993 ho fondato la mia prima società di system integration, e dal 1997 al 2007 sono stato CEO di Multilink, operatore nazionale di telecomunicazioni. Nel 2010 ho fondato Maxfone: oggi è il primo data provider indipendente in Europa specializzato in IoT e analisi predittiva, e detiene il primo brevetto italiano per l'analisi di Big Data.</p>
-        <p>Oltre all'impresa, dal 2021 al 2025 sono stato Vicepresidente Nazionale di Piccola Industria (Confindustria) con delega a innovazione e transizione digitale. Oggi coordino il gruppo di lavoro Anitec-Assinform per la transizione digitale delle PMI e faccio parte dell'Industrial Board del CINI, il Consorzio Interuniversitario Nazionale per l'Informatica. Ho approfondito l'intelligenza artificiale applicata al business con l'Executive Education del MIT Sloan, e sono certificato su Claude attraverso l'Anthropic Academy.</p>
+        <p>Oltre all'impresa, dal 2021 al 2025 sono stato Vicepresidente Nazionale di Piccola Industria (Confindustria) con delega a innovazione e transizione digitale. Da novembre 2026 sono membro del Sounding Board di Confindustria sull'intelligenza artificiale, coordino il gruppo di lavoro Anitec-Assinform per la transizione digitale delle PMI e faccio parte dell'Industrial Board del CINI, il Consorzio Interuniversitario Nazionale per l'Informatica. Ho approfondito l'intelligenza artificiale applicata al business con l'Executive Education del MIT Sloan, e sono certificato su Claude attraverso l'Anthropic Academy.</p>
         <p>Maxfone è oggi una Società Benefit, PMI Innovativa, con collaborazioni accademiche attive con l'Università di Verona, la Texas State University e il Politecnico di Milano.</p>
         <p style="color:var(--muted);font-size:0.92rem;margin-top:24px;">Fuori dal lavoro: viaggio, leggo, vado in moto — e qualche anno fa ho scritto un libro per ragazzi sul mondo degli insetti.</p>
       </div>
@@ -532,28 +539,33 @@
       <p style="color:var(--muted);max-width:600px;margin-bottom:20px;">Non sono arrivato ai dati e all'AI per moda. Ci sono arrivato passando dalle vendite, dalle telecomunicazioni, dalla guida di un'azienda nazionale, fino a fondare Maxfone.</p>
       <div class="timeline reveal">
         <div class="tl-row">
-          <div class="tl-year">1989–1996</div>
-          <div><div class="tl-title">Vendite &amp; system integration</div><div class="tl-desc">Dai primi ruoli commerciali in ambito telecomunicazioni (Mitel, Siemens Enterprise) alla fondazione della mia prima società di system integration.</div></div>
+          <div class="tl-year">2026–oggi</div>
+          <div><div class="tl-title">Sounding Board Intelligenza Artificiale, Confindustria</div><div class="tl-desc">Da novembre 2026 sono membro del Sounding Board di Confindustria dedicato all'intelligenza artificiale.</div></div>
         </div>
         <div class="tl-row">
-          <div class="tl-year">1997–2007</div>
-          <div><div class="tl-title">CEO di Multilink</div><div class="tl-desc">Guido come amministratore delegato un operatore nazionale di telecomunicazioni con presenza diretta sul territorio attraverso controllate e partnership strategiche.</div></div>
+          <div class="tl-year">2025–oggi</div>
+          <div><div class="tl-title">Coordinatore, Anitec-Assinform</div><div class="tl-desc">Guido il gruppo di lavoro per la transizione digitale delle PMI: roadshow, incentivi, rapporti con i Digital Innovation Hub.</div></div>
+        </div>
+        <div class="tl-row">
+          <div class="tl-year">2021–2025</div>
+          <div><div class="tl-title">Vicepresidente Nazionale, Piccola Industria (Confindustria)</div><div class="tl-desc">Delega a innovazione e transizione digitale, fino a novembre 2025. Coordino strategie nazionali per la trasformazione digitale delle PMI italiane.</div></div>
         </div>
         <div class="tl-row">
           <div class="tl-year">2010–oggi</div>
           <div><div class="tl-title">Fondatore &amp; CEO di Maxfone</div><div class="tl-desc">Nasce Maxfone: oggi primo data provider indipendente in Europa specializzato in IoT e analisi predittiva, con il primo brevetto italiano per l'analisi di Big Data.</div></div>
         </div>
         <div class="tl-row">
-          <div class="tl-year">2021–2025</div>
-          <div><div class="tl-title">Vicepresidente Nazionale, Piccola Industria (Confindustria)</div><div class="tl-desc">Delega a innovazione e transizione digitale, fino a novembre 2025. Coordino strategie nazionali per la trasformazione digitale delle PMI italiane.</div></div>
+          <div class="tl-year">1997–2007</div>
+          <div><div class="tl-title">CEO di Multilink</div><div class="tl-desc">Guido come amministratore delegato un operatore nazionale di telecomunicazioni con presenza diretta sul territorio attraverso controllate e partnership strategiche.</div></div>
         </div>
         <div class="tl-row" style="border-bottom:none;">
-          <div class="tl-year">2025–oggi</div>
-          <div><div class="tl-title">Coordinatore, Anitec-Assinform</div><div class="tl-desc">Guido il gruppo di lavoro per la transizione digitale delle PMI: roadshow, incentivi, rapporti con i Digital Innovation Hub.</div></div>
+          <div class="tl-year">1989–1996</div>
+          <div><div class="tl-title">Vendite &amp; system integration</div><div class="tl-desc">Dai primi ruoli commerciali in ambito telecomunicazioni (Mitel, Siemens Enterprise) alla fondazione della mia prima società di system integration.</div></div>
         </div>
       </div>
 
       <div class="roles-grid reveal">
+        <div class="role-item"><div class="r-org mono">Confindustria</div><div class="r-title">Membro Sounding Board Intelligenza Artificiale</div></div>
         <div class="role-item"><div class="r-org mono">Anitec-Assinform</div><div class="r-title">Coordinatore gruppo di lavoro transizione digitale PMI</div></div>
         <div class="role-item"><div class="r-org mono">CINI</div><div class="r-title">Industrial Board, Consorzio Interuniversitario per l'Informatica</div></div>
         <div class="role-item"><div class="r-org mono">B7 / G7</div><div class="r-title">Membro gruppo "AI e impatto sul sistema produttivo italiano"</div></div>
@@ -620,6 +632,21 @@
           <a href="#contatto" class="cta-link">Scrivimi →</a>
         </div>
       </div>
+    </div>
+  </section>
+
+  <!-- POST LINKEDIN -->
+  <section id="linkedin">
+    <div class="wrap">
+      <p class="eyebrow mono">DA LINKEDIN</p>
+      <h2 style="font-size:1.9rem;margin-bottom:12px;">Cosa sto osservando, in presa diretta.</h2>
+      <p style="color:var(--muted);max-width:600px;margin-bottom:40px;">Riflessioni su dati, intelligenza artificiale e manifattura italiana, dal mio profilo LinkedIn.</p>
+      <div class="li-consent reveal" id="liConsent">
+        <p>I post sono caricati direttamente da LinkedIn, che può impostare propri cookie. Li mostro solo se acconsenti. <a href="privacy.html#cookie">Maggiori informazioni</a>.</p>
+        <button type="button" class="btn btn-primary" id="liLoad">Mostra i post</button>
+      </div>
+      <div class="li-grid" id="liGrid" hidden></div>
+      <a class="cta-link li-all" href="https://www.linkedin.com/in/erricopaolo/recent-activity/all/" target="_blank" rel="noopener">Tutti i post su LinkedIn →</a>
     </div>
   </section>
 
@@ -1006,5 +1033,26 @@
   })();
 </script>
 
+<script>
+/* Post LinkedIn da mostrare: incollare qui gli URN (urn:li:share:… o urn:li:ugcPost:…) */
+const LINKEDIN_POSTS = [];
+(function(){
+  const box=document.getElementById('liConsent'), grid=document.getElementById('liGrid');
+  if(!box) return;
+  if(!LINKEDIN_POSTS.length){ document.getElementById('linkedin').hidden=true; var n=document.querySelector('nav a[href="#linkedin"]'); if(n) n.hidden=true; return; }
+  function load(){
+    try{ localStorage.setItem('liConsent','1'); }catch(e){}
+    LINKEDIN_POSTS.forEach(function(urn){
+      const f=document.createElement('iframe');
+      f.src='https://www.linkedin.com/embed/feed/update/'+urn+'?collapsed=1';
+      f.title='Post LinkedIn di Paolo Errico'; f.loading='lazy'; f.setAttribute('allowfullscreen','');
+      grid.appendChild(f);
+    });
+    box.hidden=true; grid.hidden=false;
+  }
+  document.getElementById('liLoad').addEventListener('click',load);
+  try{ if(localStorage.getItem('liConsent')==='1' && LINKEDIN_POSTS.length) load(); }catch(e){}
+})();
+</script>
 </body>
 </html>
