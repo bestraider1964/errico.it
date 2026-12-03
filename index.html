@@ -257,6 +257,25 @@
   .offer p{color:var(--muted);font-size:0.92rem;flex-grow:1;}
   .offer a.cta-link{color:var(--accent);font-size:0.88rem;display:inline-flex;align-items:center;gap:6px;}
   .offer a.cta-link:hover{gap:10px;}
+  .shift{display:grid;grid-template-columns:1fr auto 1fr;gap:24px;align-items:stretch;margin-bottom:48px;}
+  @media(max-width:760px){.shift{grid-template-columns:1fr;}.shift-arrow{transform:rotate(90deg);justify-self:center;}}
+  .shift-card{border:1px solid var(--line);background:var(--bg-panel);padding:32px;border-radius:var(--radius);display:flex;flex-direction:column;gap:10px;}
+  .shift-card h3{font-size:1.6rem;margin:0;}
+  .shift-card p{color:var(--muted);font-size:0.95rem;margin:0;}
+  .shift-k{color:var(--muted);font-size:0.75rem;letter-spacing:0.12em;text-transform:uppercase;}
+  .shift-sub{font-size:0.78rem;color:var(--muted);}
+  .shift-now{border-color:var(--accent-dim);}
+  .shift-now h3,.shift-now .shift-k{color:var(--accent);}
+  .shift-arrow{align-self:center;color:var(--accent);font-size:2rem;font-family:'JetBrains Mono',monospace;}
+  .fronts{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;}
+  @media(max-width:960px){.fronts{grid-template-columns:repeat(2,1fr);}}
+  @media(max-width:560px){.fronts{grid-template-columns:1fr;}}
+  .front{border-top:1px solid var(--accent-dim);padding-top:18px;display:flex;flex-direction:column;gap:8px;}
+  .front .o-id{color:var(--accent);font-size:0.78rem;}
+  .front h3{font-size:1.1rem;margin:0;}
+  .front p{color:var(--muted);font-size:0.9rem;margin:0;}
+  .shift-close{margin-top:48px;font-family:'Space Grotesk',sans-serif;font-size:1.4rem;font-weight:600;}
+  .shift-close .cta-link{color:var(--accent);font-size:1rem;margin-left:12px;white-space:nowrap;}
   .li-consent{border:1px solid var(--line);background:var(--bg-panel);padding:28px;max-width:720px;display:flex;gap:24px;align-items:center;flex-wrap:wrap;border-radius:var(--radius);}
   .li-consent p{flex:1 1 320px;color:var(--muted);font-size:0.92rem;margin:0;}
   .li-consent a{color:var(--accent);}
@@ -439,6 +458,7 @@
       <a href="#stack">Competenze</a>
       <a href="#credibilita">Percorso</a>
       <a href="#formazione">Formazione</a>
+      <a href="#anticipare">Anticipare</a>
       <a href="#imprenditori">Per imprenditori</a>
       <a href="#linkedin">Post</a>
       <a href="#contatto" class="nav-cta">Contattami</a>
@@ -540,7 +560,7 @@
       <div class="timeline reveal">
         <div class="tl-row">
           <div class="tl-year">2026–oggi</div>
-          <div><div class="tl-title">Sounding Board Intelligenza Artificiale, Confindustria</div><div class="tl-desc">Da novembre 2026 sono membro del Sounding Board di Confindustria dedicato all'intelligenza artificiale.</div></div>
+          <div><div class="tl-title">Sounding Board Intelligenza Artificiale, Confindustria</div><div class="tl-desc">Membro del Sounding Board di Confindustria dedicato all'intelligenza artificiale, mandato 2026–2028.</div></div>
         </div>
         <div class="tl-row">
           <div class="tl-year">2025–oggi</div>
@@ -603,6 +623,37 @@
         <div class="cert-row"><span class="c-type">Certificazione</span><span class="c-name">Esperto in innovazione tecnologica</span></div>
       </div>
       <a class="cert-more" href="https://www.linkedin.com/in/erricopaolo/details/certifications/" target="_blank" rel="noopener">Tutte le certificazioni su LinkedIn →</a>
+    </div>
+  </section>
+
+  <!-- ADATTARE / ANTICIPARE -->
+  <section id="anticipare">
+    <div class="wrap">
+      <p class="eyebrow mono">DALL'ADATTARSI ALL'ANTICIPARE</p>
+      <h2 style="font-size:1.9rem;margin-bottom:12px;">Dal sapersi adattare al saper anticipare.</h2>
+      <p style="color:var(--muted);max-width:640px;margin-bottom:48px;">Per anni le imprese italiane hanno vinto sapendosi adattare. Oggi energia, mercati e regole cambiano troppo in fretta: il vantaggio va a chi vede prima cosa sta succedendo e decide di conseguenza. Per anticipare servono due cose: i dati e qualcuno che aiuti a leggerli. Accompagno gli imprenditori in questo passaggio.</p>
+      <div class="shift reveal">
+        <div class="shift-card">
+          <span class="mono shift-k">Ieri</span>
+          <h3>Adattarsi</h3>
+          <p class="shift-sub mono">Tutto codificato</p>
+          <p>Si reagisce a ciò che è già successo: i costi si scoprono a bilancio, i dati si leggono a mano, la manutenzione arriva dopo il guasto.</p>
+        </div>
+        <div class="shift-arrow" aria-hidden="true">→</div>
+        <div class="shift-card shift-now">
+          <span class="mono shift-k">Oggi</span>
+          <h3>Anticipare</h3>
+          <p class="shift-sub mono">Tutto in cambiamento</p>
+          <p>Si decide su ciò che sta per succedere: consumi e fermi visibili in tempo reale, anomalie segnalate prima che diventino costi, manutenzione sulle condizioni reali delle macchine.</p>
+        </div>
+      </div>
+      <div class="fronts reveal">
+        <div class="front"><span class="o-id mono">01</span><h3>Conto economico</h3><p>Sapere quanto costano energia e fermi, macchina per macchina, prima che lo dica il bilancio.</p></div>
+        <div class="front"><span class="o-id mono">02</span><h3>Mercato in tempo reale</h3><p>Leggere i segnali mentre accadono, non a fine trimestre.</p></div>
+        <div class="front"><span class="o-id mono">03</span><h3>Crescita</h3><p>Secondo il Rapporto Piccola Industria 2026 di Confindustria, passando da 10–19 a 50–249 addetti la produttività per addetto salirebbe da 54,2 a 81,1 mila euro.</p></div>
+        <div class="front"><span class="o-id mono">04</span><h3>Regole e impatto</h3><p>Transizione 5.0, Passaporto Digitale di Prodotto, dati ESG per banche e clienti: arrivare preparati, con numeri misurati.</p></div>
+      </div>
+      <p class="shift-close">Anticipare, insieme. <a href="#contatto" class="cta-link">Parliamone →</a></p>
     </div>
   </section>
 
