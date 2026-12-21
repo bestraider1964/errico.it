@@ -553,6 +553,18 @@
   .cert-row .c-name{font-size:1rem;}
   .cert-row .c-name a{color:inherit;text-decoration:none;border-bottom:1px solid var(--accent-dim);}
   .cert-row .c-name a:hover{color:var(--accent);}
+  .li-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px;align-items:stretch;}
+  .li-card{display:flex;flex-direction:column;gap:12px;border:1px solid var(--line);background:var(--bg-panel);padding:26px;border-radius:var(--radius);color:inherit;text-decoration:none;transition:border-color .2s,transform .2s;}
+  .li-card:hover{border-color:var(--accent);transform:translateY(-2px);}
+  .li-card .li-date{font-size:0.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);}
+  .li-card h3{font-size:1.08rem;line-height:1.35;margin:0;}
+  .li-card p{color:var(--muted);font-size:0.92rem;line-height:1.6;margin:0;flex:1;}
+  .li-card .li-more{font-size:0.85rem;color:var(--accent);}
+  .li-embeds{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:24px;align-items:start;margin-top:24px;}
+  .li-embeds iframe{width:100%;height:560px;border:1px solid var(--line);border-radius:var(--radius);background:#fff;}
+  .li-foot{display:flex;gap:28px;align-items:center;flex-wrap:wrap;margin-top:32px;font-size:0.9rem;}
+  .li-foot a,.li-foot button{color:var(--accent);background:none;border:0;padding:0;font:inherit;cursor:pointer;}
+  .li-note{color:var(--muted);font-size:0.8rem;margin-top:10px;max-width:640px;}
   .cert-more{display:inline-flex;align-items:center;gap:6px;margin-top:28px;color:var(--accent);font-size:0.88rem;transition:gap .2s;}
   .cert-more:hover{gap:10px;}
 
@@ -674,6 +686,7 @@
       <a href="#formazione">Formazione</a>
       <a href="#anticipare">Anticipare</a>
       <a href="#imprenditori">Per imprenditori</a>
+      <a href="#linkedin">Post</a>
       <a href="#contatto" class="nav-cta">Contattami</a>
     </div>
   </nav>
@@ -900,6 +913,59 @@
           <a href="#contatto" class="cta-link">Scrivimi →</a>
         </div>
       </div>
+    </div>
+  </section>
+
+  <!-- POST LINKEDIN -->
+  <section id="linkedin">
+    <div class="wrap">
+      <p class="eyebrow mono">DA LINKEDIN</p>
+      <h2 style="font-size:1.9rem;margin-bottom:12px;">Cosa sto osservando, in presa diretta.</h2>
+      <p style="color:var(--muted);max-width:600px;margin-bottom:40px;">Riflessioni su dati, intelligenza artificiale e manifattura italiana, dal mio profilo LinkedIn.</p>
+      <div class="li-grid reveal" id="liGrid">
+        <a class="li-card" href="https://www.linkedin.com/feed/update/urn:li:activity:7538202079073488896/" target="_blank" rel="noopener">
+          <span class="li-date mono">14 dicembre 2026</span>
+          <h3>L&#x27;energia è un costo da subire o una variabile da governare?</h3>
+          <p>Quando parliamo di efficienza dei processi, una delle direttrici su cui lavoriamo da anni è il consumo energetico. Oggi, con oltre 200 installazioni e quasi 20.000 oggetti collegati (macchine, sensori, ERP, MES…), possiamo dirlo con una…</p>
+          <span class="li-more">Leggi su LinkedIn →</span>
+        </a>
+        <a class="li-card" href="https://www.linkedin.com/feed/update/urn:li:activity:7536437467416096768/" target="_blank" rel="noopener">
+          <span class="li-date mono">9 dicembre 2026</span>
+          <h3>Dal saper adattarsi al saper anticipare</h3>
+          <p>In quest&#x27;ultima settimana ho avuto il piacere di essere ospite in due eventi UniCredit dedicati a due temi strettamente collegati: la trasformazione e transizione digitale delle PMI e l&#x27;impatto dell&#x27;intelligenza artificiale sui processi.…</p>
+          <span class="li-more">Leggi su LinkedIn →</span>
+        </a>
+        <a class="li-card" href="https://www.linkedin.com/feed/update/urn:li:activity:7532063407131467776/" target="_blank" rel="noopener">
+          <span class="li-date mono">27 novembre 2026</span>
+          <h3>Maxfone e UniCredit: un&#x27;alleanza che si rinnova</h3>
+          <p>Quando penso a questa alleanza con UniCredit mi vengono in mente due cose. La portata e il valore strategico della partnership, certo. Ma soprattutto le persone, le nostre e il team Francesco Mario Iannella. Spesso il racconto su start…</p>
+          <span class="li-more">Leggi su LinkedIn →</span>
+        </a>
+        <a class="li-card" href="https://www.linkedin.com/feed/update/urn:li:activity:7528172321929392129/" target="_blank" rel="noopener">
+          <span class="li-date mono">16 novembre 2026</span>
+          <h3>O cresci o muori</h3>
+          <p>Detta e scritta così, questa affermazione è proprio un pugno nello stomaco e qualcuno storcerà il naso. Ma quello che dice Fausto Bianchi, presidente di Piccola Industria di Confindustria, non è molto lontano da quello che, insieme ad…</p>
+          <span class="li-more">Leggi su LinkedIn →</span>
+        </a>
+        <a class="li-card" href="https://www.linkedin.com/feed/update/urn:li:activity:7520430780066574336/" target="_blank" rel="noopener">
+          <span class="li-date mono">26 ottobre 2026</span>
+          <h3>Che fine hanno fatto i data space?</h3>
+          <p>Ho passato l’ultimo mese in giro per l’Italia a parlare di dati. Ormai mi viene così naturale che non ho più bisogno di scalette: vado a braccio. I temi e le sfide sono sempre gli stessi, mentre gli esempi si sono moltiplicati. A Torino un…</p>
+          <span class="li-more">Leggi su LinkedIn →</span>
+        </a>
+        <a class="li-card" href="https://www.linkedin.com/feed/update/urn:li:activity:7518307988764360705/" target="_blank" rel="noopener">
+          <span class="li-date mono">20 ottobre 2026</span>
+          <h3>L&#x27;AI che vede, tocca e sente, e il capitale semantico</h3>
+          <p>La Physical AI non è solo l’hype del momento, rappresenta la messa in esercizio di tutto il capitale semantico che dati, machine learning, transformer e large language model hanno…</p>
+          <span class="li-more">Leggi su LinkedIn →</span>
+        </a>
+      </div>
+      <div class="li-embeds" id="liEmbeds" hidden></div>
+      <div class="li-foot">
+        <a href="https://www.linkedin.com/in/erricopaolo/recent-activity/all/" target="_blank" rel="noopener">Tutti i post su LinkedIn →</a>
+        <button type="button" id="liLoad">Mostra i post originali</button>
+      </div>
+      <p class="li-note" id="liNote">I post originali vengono caricati da LinkedIn, che può impostare propri cookie: li mostro solo se lo chiedi. <a href="privacy.html#cookie" style="color:var(--accent);">Maggiori informazioni</a>.</p>
     </div>
   </section>
 
@@ -1286,5 +1352,24 @@
   })();
 </script>
 
+<script>
+(function(){
+  const btn=document.getElementById('liLoad'), box=document.getElementById('liEmbeds'), grid=document.getElementById('liGrid'), note=document.getElementById('liNote');
+  if(!btn) return;
+  function load(){
+    try{ localStorage.setItem('liConsent','1'); }catch(e){}
+    grid.querySelectorAll('a.li-card').forEach(function(a){
+      const id=a.href.match(/activity:(\d+)/)[1];
+      const f=document.createElement('iframe');
+      f.src='https://www.linkedin.com/embed/feed/update/urn:li:activity:'+id+'?collapsed=1';
+      f.title='Post LinkedIn di Paolo Errico'; f.loading='lazy'; f.setAttribute('allowfullscreen','');
+      box.appendChild(f);
+    });
+    grid.hidden=true; box.hidden=false; btn.hidden=true; note.hidden=true;
+  }
+  btn.addEventListener('click',load);
+  try{ if(localStorage.getItem('liConsent')==='1') load(); }catch(e){}
+})();
+</script>
 </body>
 </html>
