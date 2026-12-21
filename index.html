@@ -1094,12 +1094,12 @@
           <a href="https://www.maxfone.it" target="_blank" rel="noopener">maxfone.it</a>
         </div>
       </div>
-      <form id="contactForm" class="reveal" action="https://formsubmit.co/a05736205a358e6c77ee9e33ae5f6d55" method="POST">
-        <input type="hidden" name="_subject" value="Nuovo contatto da errico.it">
-        <input type="hidden" name="_template" value="table">
-        <input type="hidden" name="_captcha" value="false">
-        <input type="hidden" name="_next" value="https://errico.it/grazie.html">
-        <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <form id="contactForm" class="reveal" action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="0a09a9b5-7b4e-4f21-b8c9-b82a18506229">
+        <input type="hidden" name="subject" value="Nuovo contatto da errico.it">
+        <input type="hidden" name="from_name" value="Sito errico.it">
+        <input type="hidden" name="redirect" value="https://errico.it/grazie.html">
+        <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
         <div class="field">
           <label for="name">Nome</label>
           <input type="text" id="name" name="Nome" required>
@@ -1488,10 +1488,10 @@
   var form=document.getElementById('pdForm'), err=document.getElementById('pdErr'), send=document.getElementById('pdSend'), link=document.getElementById('pdLink'), cur=null;
   function url(k){return atob(D[k].f);}
   function notify(data,k){
-    var fd=new FormData(); fd.append('_subject','Download da errico.it: '+D[k].t); fd.append('_template','table'); fd.append('_captcha','false');
+    var fd=new FormData(); fd.append('access_key','0a09a9b5-7b4e-4f21-b8c9-b82a18506229'); fd.append('subject','Download da errico.it: '+D[k].t); fd.append('from_name','Sito errico.it');
     fd.append('Documento',D[k].t); for(var n in data) fd.append(n,data[n]);
-    var u='https://formsubmit.co/ajax/a05736205a358e6c77ee9e33ae5f6d55';
-    /* invio in background: il download non aspetta la risposta di FormSubmit */
+    var u='https://api.web3forms.com/submit';
+    /* invio in background: il download non aspetta la risposta del servizio di notifica */
     try{ if(navigator.sendBeacon && navigator.sendBeacon(u,fd)) return; }catch(e){}
     try{ fetch(u,{method:'POST',mode:'no-cors',keepalive:true,body:fd}).catch(function(){}); }catch(e){}
   }
