@@ -1492,8 +1492,8 @@
     fd.append('Documento',D[k].t); for(var n in data) fd.append(n,data[n]);
     var u='https://api.web3forms.com/submit';
     /* invio in background: il download non aspetta la risposta del servizio di notifica */
-    try{ if(navigator.sendBeacon && navigator.sendBeacon(u,fd)) return; }catch(e){}
-    try{ fetch(u,{method:'POST',mode:'no-cors',keepalive:true,body:fd}).catch(function(){}); }catch(e){}
+    try{ fetch(u,{method:'POST',headers:{'Accept':'application/json'},keepalive:true,body:fd}).catch(function(){ try{navigator.sendBeacon(u,fd);}catch(e){} }); }
+    catch(e){ try{navigator.sendBeacon(u,fd);}catch(e2){} }
   }
   function go(k){ link.href=url(k); dlg.classList.add('done'); try{link.click();}catch(e){} }
   function open(k){
