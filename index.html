@@ -610,6 +610,10 @@
   .pub-dialog .pd-ok{display:none;flex-direction:column;gap:14px;}
   .pub-dialog.done .pd-form{display:none;}
   .pub-dialog.done .pd-ok{display:flex;}
+  @keyframes pdPulse{0%,100%{box-shadow:0 0 0 0 rgba(232,163,61,.75);transform:scale(1);}50%{box-shadow:0 0 0 12px rgba(232,163,61,0);transform:scale(1.06);}}
+  .pub-dialog.done #pdLink{animation:pdPulse 1.2s ease-in-out infinite;}
+  .pub-dialog.done #pdLink:hover{animation:none;}
+  @media (prefers-reduced-motion:reduce){.pub-dialog.done #pdLink{animation:none;}}
   .pub-dialog .pd-done-t{margin:0;font-size:1.25rem;font-weight:600;color:var(--accent,#e0a84e);}
   @media(max-width:560px){.pub-grid{grid-template-columns:1fr;}.pub-card{grid-template-columns:1fr;}.pub-cover{max-width:220px;}}
   .li-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px;align-items:stretch;}
