@@ -938,8 +938,8 @@
         <div class="pd-row"><button type="submit" class="btn btn-primary" id="pdSend">Scarica il PDF</button><button type="button" class="pd-close" data-close>Annulla</button></div>
       </form>
       <div class="pd-ok">
-        <p class="pd-sub">Grazie! Il download dovrebbe partire da solo. Se non parte, usa il pulsante qui sotto.</p>
-        <div class="pd-row"><a class="btn btn-primary" id="pdLink" href="#" download>Scarica il PDF</a><button type="button" class="pd-close" data-close>Chiudi</button></div>
+        <p class="pd-sub">Grazie! Il documento si apre in una nuova scheda. Se non si apre, usa il pulsante qui sotto.</p>
+        <div class="pd-row"><a class="btn btn-primary" id="pdLink" href="#" target="_blank" rel="noopener">Apri il PDF</a><button type="button" class="pd-close" data-close>Chiudi</button></div>
       </div>
     </div>
   </dialog>
@@ -1493,7 +1493,7 @@
     try{ fetch(u,{method:'POST',headers:{'Accept':'application/json'},keepalive:true,body:fd}).catch(function(){ try{navigator.sendBeacon(u,fd);}catch(e){} }); }
     catch(e){ try{navigator.sendBeacon(u,fd);}catch(e2){} }
   }
-  function go(k){ link.href=url(k); dlg.classList.add('done'); try{link.click();}catch(e){} }
+  function go(k){ var u=url(k); link.href=u; dlg.classList.add('done'); var w=null; try{ w=window.open(u,'_blank','noopener'); }catch(e){} }
   function open(k){
     cur=k; document.getElementById('pdTitle').textContent=D[k].t; err.textContent=''; dlg.classList.remove('done');
     var saved=null; try{saved=JSON.parse(localStorage.getItem('pubLead')||'null');}catch(e){}
