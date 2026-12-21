@@ -598,10 +598,11 @@
   .pub-card h3{font-size:1.12rem;line-height:1.35;margin:8px 0 10px;}
   .pub-card p{color:var(--muted);font-size:0.92rem;line-height:1.6;margin:0 0 16px;}
   .pub-card .pub-dl{color:var(--accent);font-size:0.88rem;text-decoration:none;border:0;border-bottom:1px solid var(--accent-dim);background:none;padding:0;font-family:inherit;cursor:pointer;}
-  .pub-dialog{margin:auto;max-height:calc(100vh - 32px);overflow:auto;border:1px solid var(--line);background:var(--bg);color:var(--text);border-radius:var(--radius);padding:0;max-width:480px;width:calc(100% - 32px);}
-  .pub-dialog::backdrop{background:rgba(5,7,10,.75);}
-  .pub-dialog .pd-in{padding:30px;display:flex;flex-direction:column;gap:16px;}
-  .pub-dialog h3{font-size:1.15rem;line-height:1.35;margin:0;}
+  .pub-dialog{grid-column:1/-1;border-top:1px solid var(--line);margin-top:8px;padding-top:22px;}
+  .pub-dialog[hidden]{display:none;}
+  .pub-dialog .pd-in{display:flex;flex-direction:column;gap:14px;max-width:560px;}
+  .pub-dialog .pd-form{display:flex;flex-direction:column;gap:14px;}
+  .pub-dialog h3{display:none;}
   .pub-dialog .pd-sub{color:var(--muted);font-size:0.88rem;margin:0;}
   .pub-dialog .pd-err{color:#ff8a7a;font-size:0.82rem;min-height:1em;margin:0;}
   .pub-dialog .pd-row{display:flex;gap:14px;align-items:center;flex-wrap:wrap;}
@@ -922,12 +923,11 @@
     </div>
   </section>
 
-  <dialog class="pub-dialog" id="pubDialog" aria-labelledby="pdTitle">
+  <div class="pub-dialog" id="pubDialog" hidden aria-labelledby="pdTitle">
     <div class="pd-in">
-      <p class="eyebrow mono" style="margin:0;">DOWNLOAD</p>
       <h3 id="pdTitle"></h3>
       <form class="pd-form" id="pdForm" novalidate>
-        <p class="pd-sub">Lascia la tua email aziendale e il download parte subito.</p>
+        <p class="pd-sub">Lascia la tua email aziendale: il documento si apre subito in una nuova scheda.</p>
         <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
         <div class="field"><label for="pdName">Nome e cognome</label><input type="text" id="pdName" name="Nome" autocomplete="name" required></div>
         <div class="field"><label for="pdEmail">Email aziendale</label><input type="email" id="pdEmail" name="Email" autocomplete="email" required></div>
@@ -938,11 +938,11 @@
         <div class="pd-row"><button type="submit" class="btn btn-primary" id="pdSend">Scarica il PDF</button><button type="button" class="pd-close" data-close>Annulla</button></div>
       </form>
       <div class="pd-ok">
-        <p class="pd-sub">Grazie! Il documento si apre in una nuova scheda. Se non si apre, usa il pulsante qui sotto.</p>
+        <p class="pd-sub">Grazie! Il documento è aperto in una nuova scheda. Se non la vedi, usa il pulsante qui sotto.</p>
         <div class="pd-row"><a class="btn btn-primary" id="pdLink" href="#" target="_blank" rel="noopener">Apri il PDF</a><button type="button" class="pd-close" data-close>Chiudi</button></div>
       </div>
     </div>
-  </dialog>
+  </div>
 
   <!-- POST LINKEDIN -->
   <section id="linkedin">
@@ -1494,14 +1494,17 @@
     catch(e){ try{navigator.sendBeacon(u,fd);}catch(e2){} }
   }
   function go(k){ var u=url(k); link.href=u; dlg.classList.add('done'); var w=null; try{ w=window.open(u,'_blank','noopener'); }catch(e){} }
-  function open(k){
-    cur=k; document.getElementById('pdTitle').textContent=D[k].t; err.textContent=''; dlg.classList.remove('done');
+  function open(k,btn){
     var saved=null; try{saved=JSON.parse(localStorage.getItem('pubLead')||'null');}catch(e){}
-    if(dlg.showModal) dlg.showModal(); else dlg.setAttribute('open','');
-    if(saved){ notify(saved,k); go(k); }
+    if(saved){ notify(saved,k); try{ window.open(url(k),'_blank','noopener'); }catch(e){} return; }
+    cur=k; document.getElementById('pdTitle').textContent=D[k].t; err.textContent=''; dlg.classList.remove('done');
+    var card=btn.closest('.pub-card'); if(card && dlg.parentNode!==card) card.appendChild(dlg);
+    dlg.hidden=false;
+    try{ dlg.scrollIntoView({block:'nearest',behavior:'smooth'}); }catch(e){}
+    setTimeout(function(){ try{ form.Nome.focus({preventScroll:true}); }catch(e){} },250);
   }
-  document.querySelectorAll('[data-pub]').forEach(function(b){ b.addEventListener('click',function(e){e.preventDefault(); open(b.getAttribute('data-pub'));}); });
-  dlg.querySelectorAll('[data-close]').forEach(function(b){ b.addEventListener('click',function(){ dlg.close ? dlg.close() : dlg.removeAttribute('open'); }); });
+  document.querySelectorAll('[data-pub]').forEach(function(b){ b.addEventListener('click',function(e){e.preventDefault(); open(b.getAttribute('data-pub'),b);}); });
+  dlg.querySelectorAll('[data-close]').forEach(function(b){ b.addEventListener('click',function(){ dlg.hidden=true; }); });
   form.addEventListener('submit',function(e){
     e.preventDefault(); err.textContent='';
     if(form._honey.value) return;
