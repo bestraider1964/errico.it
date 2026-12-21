@@ -929,7 +929,6 @@
       <h3 id="pdTitle"></h3>
       <form class="pd-form" id="pdForm" novalidate>
         <p class="pd-sub">Lascia la tua email aziendale per ricevere subito il documento.</p>
-        <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
         <div class="field"><label for="pdName">Nome e cognome</label><input type="text" id="pdName" name="Nome" autocomplete="name" required></div>
         <div class="field"><label for="pdEmail">Email aziendale</label><input type="email" id="pdEmail" name="Email" autocomplete="email" required></div>
         <div class="field"><label for="pdCompany">Azienda</label><input type="text" id="pdCompany" name="Azienda" autocomplete="organization" required></div>
@@ -1509,7 +1508,6 @@
   dlg.querySelectorAll('[data-close]').forEach(function(b){ b.addEventListener('click',function(){ dlg.hidden=true; }); });
   form.addEventListener('submit',function(e){
     e.preventDefault(); err.textContent='';
-    if(form._honey.value) return;
     function bad(m){ err.textContent=m; try{ err.scrollIntoView({block:'center',behavior:'smooth'}); }catch(x){} }
     var name=form.Nome.value.trim(), mail=form.Email.value.trim().toLowerCase(), comp=form.Azienda.value.trim();
     if(!name||!comp){ bad('Compila nome e azienda.'); return; }
