@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /pubblicazioni/d/
 
 Sitemap: https://errico.it/sitemap.xml

@@ -23,8 +23,8 @@ Dati di processo e decisioni d'impresa; dal sapersi adattare al saper anticipare
 - Partnership tecnologiche su manifattura, energia e filiere agro-alimentari
 
 ## Pubblicazioni
-- [Il dato di processo come fattore abilitante della Physical AI nella manifattura](https://errico.it/pubblicazioni/Errico-2026-Dato-di-processo-Physical-AI.pdf) — working paper, ottobre 2026
-- [Dati ambientali misurati, non stimati](https://errico.it/pubblicazioni/Maxfone-White-Paper-Dati-ambientali-misurati.pdf) — white paper per HSE ed energy manager, dicembre 2026
+- [Il dato di processo come fattore abilitante della Physical AI nella manifattura](https://errico.it/#pubblicazioni) — working paper, ottobre 2026
+- [Dati ambientali misurati, non stimati](https://errico.it/#pubblicazioni) — white paper per HSE ed energy manager, dicembre 2026
 
 ## Formazione e certificazioni
 - Claude Academy: AI capabilities and limitations; AI Fluency: Framework and foundations (2026)

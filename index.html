@@ -263,7 +263,7 @@
    },
    "datePublished": "2026-10-19",
    "inLanguage": "it",
-   "url": "https://errico.it/pubblicazioni/Errico-2026-Dato-di-processo-Physical-AI.pdf",
+   "url": "https://errico.it/#pubblicazioni",
    "image": "https://errico.it/pubblicazioni/copertina-physical-ai.jpg",
    "genre": "Working paper",
    "copyrightHolder": {
@@ -284,7 +284,7 @@
    },
    "datePublished": "2026-12",
    "inLanguage": "it",
-   "url": "https://errico.it/pubblicazioni/Maxfone-White-Paper-Dati-ambientali-misurati.pdf",
+   "url": "https://errico.it/#pubblicazioni",
    "image": "https://errico.it/pubblicazioni/copertina-dati-ambientali.jpg",
    "genre": "White paper"
   }
@@ -597,7 +597,18 @@
   .pub-card .pub-type{font-size:0.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);}
   .pub-card h3{font-size:1.12rem;line-height:1.35;margin:8px 0 10px;}
   .pub-card p{color:var(--muted);font-size:0.92rem;line-height:1.6;margin:0 0 16px;}
-  .pub-card .pub-dl{color:var(--accent);font-size:0.88rem;text-decoration:none;border-bottom:1px solid var(--accent-dim);}
+  .pub-card .pub-dl{color:var(--accent);font-size:0.88rem;text-decoration:none;border:0;border-bottom:1px solid var(--accent-dim);background:none;padding:0;font-family:inherit;cursor:pointer;}
+  .pub-dialog{margin:auto;max-height:calc(100vh - 32px);overflow:auto;border:1px solid var(--line);background:var(--bg);color:var(--text);border-radius:var(--radius);padding:0;max-width:480px;width:calc(100% - 32px);}
+  .pub-dialog::backdrop{background:rgba(5,7,10,.75);}
+  .pub-dialog .pd-in{padding:30px;display:flex;flex-direction:column;gap:16px;}
+  .pub-dialog h3{font-size:1.15rem;line-height:1.35;margin:0;}
+  .pub-dialog .pd-sub{color:var(--muted);font-size:0.88rem;margin:0;}
+  .pub-dialog .pd-err{color:#ff8a7a;font-size:0.82rem;min-height:1em;margin:0;}
+  .pub-dialog .pd-row{display:flex;gap:14px;align-items:center;flex-wrap:wrap;}
+  .pub-dialog .pd-close{background:none;border:0;color:var(--muted);cursor:pointer;font-size:0.85rem;padding:0;}
+  .pub-dialog .pd-ok{display:none;flex-direction:column;gap:14px;}
+  .pub-dialog.done .pd-form{display:none;}
+  .pub-dialog.done .pd-ok{display:flex;}
   @media(max-width:560px){.pub-grid{grid-template-columns:1fr;}.pub-card{grid-template-columns:1fr;}.pub-cover{max-width:220px;}}
   .li-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px;align-items:stretch;}
   .li-card{display:flex;flex-direction:column;gap:12px;border:1px solid var(--line);background:var(--bg-panel);padding:26px;border-radius:var(--radius);color:inherit;text-decoration:none;transition:border-color .2s,transform .2s;}
@@ -971,26 +982,48 @@
       <p style="color:var(--muted);max-width:600px;margin-bottom:40px;">Working paper e white paper su dati di processo, intelligenza artificiale e sostenibilità nella manifattura. Liberamente consultabili.</p>
       <div class="pub-grid reveal">
         <article class="pub-card">
-          <a class="pub-cover" href="pubblicazioni/Errico-2026-Dato-di-processo-Physical-AI.pdf" target="_blank" rel="noopener"><img src="pubblicazioni/copertina-physical-ai.jpg" width="600" height="849" loading="lazy" decoding="async" alt="Copertina: Il dato di processo come fattore abilitante della Physical AI nella manifattura"></a>
+          <a class="pub-cover" href="#pubblicazioni" data-pub="pai"><img src="pubblicazioni/copertina-physical-ai.jpg" width="600" height="849" loading="lazy" decoding="async" alt="Copertina: Il dato di processo come fattore abilitante della Physical AI nella manifattura"></a>
           <div>
             <span class="pub-type mono">Working paper · Ottobre 2026</span>
             <h3>Il dato di processo come fattore abilitante della Physical AI nella manifattura</h3>
             <p>Architetture di integrazione e una variante local-first per le PMI manifatturiere: perché robot e sistemi autonomi diventano utili in fabbrica solo quando possono attingere, in tempo reale, alla storia dei processi in cui lavorano.</p>
-            <a class="pub-dl" href="pubblicazioni/Errico-2026-Dato-di-processo-Physical-AI.pdf" target="_blank" rel="noopener">Scarica il PDF (1,4 MB) ↓</a>
+            <button type="button" class="pub-dl" data-pub="pai">Scarica il PDF (1,4 MB) ↓</button>
           </div>
         </article>
         <article class="pub-card">
-          <a class="pub-cover" href="pubblicazioni/Maxfone-White-Paper-Dati-ambientali-misurati.pdf" target="_blank" rel="noopener"><img src="pubblicazioni/copertina-dati-ambientali.jpg" width="600" height="849" loading="lazy" decoding="async" alt="Copertina: Dati ambientali misurati, non stimati"></a>
+          <a class="pub-cover" href="#pubblicazioni" data-pub="hse"><img src="pubblicazioni/copertina-dati-ambientali.jpg" width="600" height="849" loading="lazy" decoding="async" alt="Copertina: Dati ambientali misurati, non stimati"></a>
           <div>
             <span class="pub-type mono">White paper · Dicembre 2026</span>
             <h3>Dati ambientali misurati, non stimati</h3>
             <p>Guida per HSE ed energy manager: come passare dalle stime ai dati misurati su energia, acqua ed emissioni, per basare su numeri reali diagnosi, rendicontazione e decisioni.</p>
-            <a class="pub-dl" href="pubblicazioni/Maxfone-White-Paper-Dati-ambientali-misurati.pdf" target="_blank" rel="noopener">Scarica il PDF (0,7 MB) ↓</a>
+            <button type="button" class="pub-dl" data-pub="hse">Scarica il PDF (0,7 MB) ↓</button>
           </div>
         </article>
       </div>
     </div>
   </section>
+
+  <dialog class="pub-dialog" id="pubDialog" aria-labelledby="pdTitle">
+    <div class="pd-in">
+      <p class="eyebrow mono" style="margin:0;">DOWNLOAD</p>
+      <h3 id="pdTitle"></h3>
+      <form class="pd-form" id="pdForm" novalidate>
+        <p class="pd-sub">Lascia la tua email aziendale e il download parte subito.</p>
+        <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="field"><label for="pdName">Nome e cognome</label><input type="text" id="pdName" name="Nome" autocomplete="name" required></div>
+        <div class="field"><label for="pdEmail">Email aziendale</label><input type="email" id="pdEmail" name="Email" autocomplete="email" required></div>
+        <div class="field"><label for="pdCompany">Azienda</label><input type="text" id="pdCompany" name="Azienda" autocomplete="organization" required></div>
+        <label class="consent"><input type="checkbox" id="pdPrivacy" required><span>Ho letto l'<a href="privacy.html#download" target="_blank" rel="noopener">informativa privacy</a> e acconsento al trattamento dei miei dati per ricevere il documento.</span></label>
+        <label class="consent"><input type="checkbox" id="pdRecontact"><span>Facoltativo: acconsento a essere ricontattato da Paolo Errico sui temi del documento.</span></label>
+        <p class="pd-err" id="pdErr" role="alert"></p>
+        <div class="pd-row"><button type="submit" class="btn btn-primary" id="pdSend">Scarica il PDF</button><button type="button" class="pd-close" data-close>Annulla</button></div>
+      </form>
+      <div class="pd-ok">
+        <p class="pd-sub">Grazie! Il download dovrebbe partire da solo. Se non parte, usa il pulsante qui sotto.</p>
+        <div class="pd-row"><a class="btn btn-primary" id="pdLink" href="#" download>Scarica il PDF</a><button type="button" class="pd-close" data-close>Chiudi</button></div>
+      </div>
+    </div>
+  </dialog>
 
   <!-- POST LINKEDIN -->
   <section id="linkedin">
@@ -1445,6 +1478,43 @@
   }
   btn.addEventListener('click',load);
   try{ if(localStorage.getItem('liConsent')==='1') load(); }catch(e){}
+})();
+</script>
+<script>
+(function(){
+  var D={pai:{t:"Il dato di processo come fattore abilitante della Physical AI nella manifattura",f:"cHViYmxpY2F6aW9uaS9kL2I1MTBhYjA1N2FlZmRkZTQvRXJyaWNvLTIwMjYtRGF0by1kaS1wcm9jZXNzby1QaHlzaWNhbC1BSS5wZGY="},hse:{t:"Dati ambientali misurati, non stimati",f:"cHViYmxpY2F6aW9uaS9kL2I1MTBhYjA1N2FlZmRkZTQvTWF4Zm9uZS1XaGl0ZS1QYXBlci1EYXRpLWFtYmllbnRhbGktbWlzdXJhdGkucGRm"}};
+  var FREE=/@(gmail|googlemail|yahoo|ymail|rocketmail|hotmail|outlook|live|msn|icloud|me|mac|aol|gmx|web|mail|email|libero|virgilio|alice|tim|tin|tiscali|fastwebnet|inwind|iol|katamail|blu|vodafone|teletu|aruba|proton|protonmail|pm|tutanota|tuta|yandex|zoho|hey|qq|163|126|outlook\.com|hotmail\.com)\./i;
+  var dlg=document.getElementById('pubDialog'); if(!dlg) return;
+  var form=document.getElementById('pdForm'), err=document.getElementById('pdErr'), send=document.getElementById('pdSend'), link=document.getElementById('pdLink'), cur=null;
+  function url(k){return atob(D[k].f);}
+  function notify(data,k){
+    var fd=new FormData(); fd.append('_subject','Download da errico.it: '+D[k].t); fd.append('_template','table'); fd.append('_captcha','false');
+    fd.append('Documento',D[k].t); for(var n in data) fd.append(n,data[n]);
+    return fetch('https://formsubmit.co/ajax/a05736205a358e6c77ee9e33ae5f6d55',{method:'POST',headers:{'Accept':'application/json'},body:fd}).then(function(r){if(!r.ok) throw 0; return r.json();});
+  }
+  function go(k){ link.href=url(k); dlg.classList.add('done'); try{link.click();}catch(e){} }
+  function open(k){
+    cur=k; document.getElementById('pdTitle').textContent=D[k].t; err.textContent=''; dlg.classList.remove('done');
+    var saved=null; try{saved=JSON.parse(localStorage.getItem('pubLead')||'null');}catch(e){}
+    if(dlg.showModal) dlg.showModal(); else dlg.setAttribute('open','');
+    if(saved){ notify(saved,k).catch(function(){}); go(k); }
+  }
+  document.querySelectorAll('[data-pub]').forEach(function(b){ b.addEventListener('click',function(e){e.preventDefault(); open(b.getAttribute('data-pub'));}); });
+  dlg.querySelectorAll('[data-close]').forEach(function(b){ b.addEventListener('click',function(){ dlg.close ? dlg.close() : dlg.removeAttribute('open'); }); });
+  form.addEventListener('submit',function(e){
+    e.preventDefault(); err.textContent='';
+    if(form._honey.value) return;
+    var name=form.Nome.value.trim(), mail=form.Email.value.trim().toLowerCase(), comp=form.Azienda.value.trim();
+    if(!name||!comp){ err.textContent='Compila nome e azienda.'; return; }
+    if(!/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(mail)){ err.textContent='Inserisci un indirizzo email valido.'; return; }
+    if(FREE.test(mail)){ err.textContent='Serve un indirizzo email aziendale: Gmail, Libero, Hotmail e simili non sono accettati.'; return; }
+    if(!document.getElementById('pdPrivacy').checked){ err.textContent='Per scaricare il documento serve il consenso al trattamento dei dati.'; return; }
+    var data={'Nome':name,'Email':mail,'Azienda':comp,'Consenso privacy':'Sì','Consenso a essere ricontattato':document.getElementById('pdRecontact').checked?'Sì':'No'};
+    send.disabled=true; send.textContent='Invio…';
+    notify(data,cur).then(function(){ try{localStorage.setItem('pubLead',JSON.stringify(data));}catch(e){} go(cur); })
+      .catch(function(){ err.textContent='Invio non riuscito. Controlla la connessione e riprova.'; })
+      .then(function(){ send.disabled=false; send.textContent='Scarica il PDF'; });
+  });
 })();
 </script>
 </body>
