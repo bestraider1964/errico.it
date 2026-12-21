@@ -610,6 +610,7 @@
   .pub-dialog .pd-ok{display:none;flex-direction:column;gap:14px;}
   .pub-dialog.done .pd-form{display:none;}
   .pub-dialog.done .pd-ok{display:flex;}
+  .pub-dialog .pd-done-t{margin:0;font-size:1.25rem;font-weight:600;color:var(--accent,#e0a84e);}
   @media(max-width:560px){.pub-grid{grid-template-columns:1fr;}.pub-card{grid-template-columns:1fr;}.pub-cover{max-width:220px;}}
   .li-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px;align-items:stretch;}
   .li-card{display:flex;flex-direction:column;gap:12px;border:1px solid var(--line);background:var(--bg-panel);padding:26px;border-radius:var(--radius);color:inherit;text-decoration:none;transition:border-color .2s,transform .2s;}
@@ -927,7 +928,7 @@
     <div class="pd-in">
       <h3 id="pdTitle"></h3>
       <form class="pd-form" id="pdForm" novalidate>
-        <p class="pd-sub">Lascia la tua email aziendale: il documento si apre subito in una nuova scheda.</p>
+        <p class="pd-sub">Lascia la tua email aziendale per ricevere subito il documento.</p>
         <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
         <div class="field"><label for="pdName">Nome e cognome</label><input type="text" id="pdName" name="Nome" autocomplete="name" required></div>
         <div class="field"><label for="pdEmail">Email aziendale</label><input type="email" id="pdEmail" name="Email" autocomplete="email" required></div>
@@ -938,8 +939,9 @@
         <div class="pd-row"><button type="submit" class="btn btn-primary" id="pdSend">Scarica il PDF</button><button type="button" class="pd-close" data-close>Annulla</button></div>
       </form>
       <div class="pd-ok">
-        <p class="pd-sub">Grazie! Il documento è aperto in una nuova scheda. Se non la vedi, usa il pulsante qui sotto.</p>
-        <div class="pd-row"><a class="btn btn-primary" id="pdLink" href="#" target="_blank" rel="noopener">Apri il PDF</a><button type="button" class="pd-close" data-close>Chiudi</button></div>
+        <p class="pd-done-t">✓ Grazie, il documento è pronto.</p>
+        <p class="pd-sub">Clicca il pulsante per aprirlo: potrai leggerlo e salvarlo.</p>
+        <div class="pd-row"><a class="btn btn-primary" id="pdLink" href="#" target="_blank" rel="noopener">Apri il PDF ↗</a><button type="button" class="pd-close" data-close>Chiudi</button></div>
       </div>
     </div>
   </div>
@@ -1493,7 +1495,7 @@
     try{ fetch(u,{method:'POST',headers:{'Accept':'application/json'},keepalive:true,body:fd}).catch(function(){ try{navigator.sendBeacon(u,fd);}catch(e){} }); }
     catch(e){ try{navigator.sendBeacon(u,fd);}catch(e2){} }
   }
-  function go(k){ var u=url(k); link.href=u; dlg.classList.add('done'); var w=null; try{ w=window.open(u,'_blank','noopener'); }catch(e){} }
+  function go(k){ link.href=url(k); dlg.classList.add('done'); try{ dlg.querySelector('.pd-ok').scrollIntoView({block:'center'}); }catch(e){} setTimeout(function(){ try{ link.focus({preventScroll:true}); }catch(e){} },300); }
   function open(k,btn){
     var saved=null; try{saved=JSON.parse(localStorage.getItem('pubLead')||'null');}catch(e){}
     if(saved){ notify(saved,k); try{ window.open(url(k),'_blank','noopener'); }catch(e){} return; }
@@ -1508,11 +1510,12 @@
   form.addEventListener('submit',function(e){
     e.preventDefault(); err.textContent='';
     if(form._honey.value) return;
+    function bad(m){ err.textContent=m; try{ err.scrollIntoView({block:'center',behavior:'smooth'}); }catch(x){} }
     var name=form.Nome.value.trim(), mail=form.Email.value.trim().toLowerCase(), comp=form.Azienda.value.trim();
-    if(!name||!comp){ err.textContent='Compila nome e azienda.'; return; }
-    if(!/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(mail)){ err.textContent='Inserisci un indirizzo email valido.'; return; }
-    if(FREE.test(mail)){ err.textContent='Serve un indirizzo email aziendale: Gmail, Libero, Hotmail e simili non sono accettati.'; return; }
-    if(!document.getElementById('pdPrivacy').checked){ err.textContent='Per scaricare il documento serve il consenso al trattamento dei dati.'; return; }
+    if(!name||!comp){ bad('Compila nome e azienda.'); return; }
+    if(!/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(mail)){ bad('Inserisci un indirizzo email valido.'); return; }
+    if(FREE.test(mail)){ bad('Serve un indirizzo email aziendale: Gmail, Libero, Hotmail e simili non sono accettati.'); return; }
+    if(!document.getElementById('pdPrivacy').checked){ bad('Per scaricare il documento serve il consenso al trattamento dei dati.'); return; }
     var data={'Nome':name,'Email':mail,'Azienda':comp,'Consenso privacy':'Sì','Consenso a essere ricontattato':document.getElementById('pdRecontact').checked?'Sì':'No'};
     notify(data,cur);
     try{localStorage.setItem('pubLead',JSON.stringify(data));}catch(e){}
