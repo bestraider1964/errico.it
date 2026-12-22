@@ -287,6 +287,24 @@
    "url": "https://errico.it/#pubblicazioni",
    "image": "https://errico.it/pubblicazioni/copertina-dati-ambientali.jpg",
    "genre": "White paper"
+  },
+  {
+   "@type": "Report",
+   "@id": "https://errico.it/#white-paper-patto-energia",
+   "name": "Il patto per l'energia",
+   "headline": "Il patto per l'energia",
+   "description": "Conoscere il profilo dei consumi per governare il costo dell'energia: perché il prezzo della luce segue quello del gas, che cosa la bolletta non dice e in quali tre livelli una PMI manifatturiera può leggere i propri consumi.",
+   "author": {
+    "@id": "https://errico.it/#paolo-errico"
+   },
+   "publisher": {
+    "@id": "https://www.maxfone.it/#organization"
+   },
+   "datePublished": "2026-12-21",
+   "inLanguage": "it",
+   "url": "https://errico.it/#pubblicazioni",
+   "image": "https://errico.it/pubblicazioni/copertina-patto-energia.jpg",
+   "genre": "White paper"
   }
  ]
 }
@@ -591,6 +609,7 @@
   .cert-row .c-name a:hover{color:var(--accent);}
   .pub-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(420px,1fr));gap:28px;}
   .pub-card{display:grid;grid-template-columns:170px 1fr;gap:26px;border:1px solid var(--line);background:var(--bg-panel);padding:26px;border-radius:var(--radius);align-items:start;}
+  .pub-new{grid-column:1/-1;}
   .pub-cover{display:block;border-radius:4px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.45);transition:transform .25s;}
   .pub-cover:hover{transform:translateY(-3px) rotate(-1deg);}
   .pub-cover img{display:block;width:100%;height:auto;}
@@ -904,8 +923,17 @@
     <div class="wrap">
       <p class="eyebrow mono">PUBBLICAZIONI</p>
       <h2 style="font-size:1.9rem;margin-bottom:12px;">Quello che ho messo per iscritto.</h2>
-      <p style="color:var(--muted);max-width:600px;margin-bottom:40px;">Working paper e white paper su dati di processo, intelligenza artificiale e sostenibilità nella manifattura. Si scaricano gratuitamente lasciando un'email aziendale.</p>
+      <p style="color:var(--muted);max-width:600px;margin-bottom:40px;">Working paper e white paper su dati di processo, intelligenza artificiale, energia e sostenibilità nella manifattura. Si scaricano gratuitamente lasciando un'email aziendale.</p>
       <div class="pub-grid reveal">
+        <article class="pub-card pub-new">
+          <a class="pub-cover" href="#pubblicazioni" data-pub="patto"><img src="pubblicazioni/copertina-patto-energia.jpg" width="600" height="850" loading="lazy" decoding="async" alt="Copertina: Il patto per l'energia"></a>
+          <div>
+            <span class="pub-type mono">White paper · Dicembre 2026</span>
+            <h3>Il patto per l'energia</h3>
+            <p>Conoscere il profilo dei consumi per governare il costo dell'energia: perché il prezzo della luce segue quello del gas, che cosa la bolletta non dice e in quali tre livelli una PMI manifatturiera può leggere i propri consumi.</p>
+            <button type="button" class="pub-dl" data-pub="patto">Scarica il PDF (1,0 MB) ↓</button>
+          </div>
+        </article>
         <article class="pub-card">
           <a class="pub-cover" href="#pubblicazioni" data-pub="pai"><img src="pubblicazioni/copertina-physical-ai.jpg" width="600" height="849" loading="lazy" decoding="async" alt="Copertina: Il dato di processo come fattore abilitante della Physical AI nella manifattura"></a>
           <div>
@@ -1485,7 +1513,7 @@
 </script>
 <script>
 (function(){
-  var D={pai:{t:"Il dato di processo come fattore abilitante della Physical AI nella manifattura",f:"cHViYmxpY2F6aW9uaS9kL2I1MTBhYjA1N2FlZmRkZTQvRXJyaWNvLTIwMjYtRGF0by1kaS1wcm9jZXNzby1QaHlzaWNhbC1BSS5wZGY="},hse:{t:"Dati ambientali misurati, non stimati",f:"cHViYmxpY2F6aW9uaS9kL2I1MTBhYjA1N2FlZmRkZTQvTWF4Zm9uZS1XaGl0ZS1QYXBlci1EYXRpLWFtYmllbnRhbGktbWlzdXJhdGkucGRm"}};
+  var D={patto:{t:"Il patto per l'energia",f:"cHViYmxpY2F6aW9uaS9kL2I1MTBhYjA1N2FlZmRkZTQvRXJyaWNvLTIwMjYtSWwtcGF0dG8tcGVyLWwtZW5lcmdpYS5wZGY="},pai:{t:"Il dato di processo come fattore abilitante della Physical AI nella manifattura",f:"cHViYmxpY2F6aW9uaS9kL2I1MTBhYjA1N2FlZmRkZTQvRXJyaWNvLTIwMjYtRGF0by1kaS1wcm9jZXNzby1QaHlzaWNhbC1BSS5wZGY="},hse:{t:"Dati ambientali misurati, non stimati",f:"cHViYmxpY2F6aW9uaS9kL2I1MTBhYjA1N2FlZmRkZTQvTWF4Zm9uZS1XaGl0ZS1QYXBlci1EYXRpLWFtYmllbnRhbGktbWlzdXJhdGkucGRm"}};
   var FREE=/@(gmail|googlemail|yahoo|ymail|rocketmail|hotmail|outlook|live|msn|icloud|me|mac|aol|gmx|web|mail|email|libero|virgilio|alice|tim|tin|tiscali|fastwebnet|inwind|iol|katamail|blu|vodafone|teletu|aruba|proton|protonmail|pm|tutanota|tuta|yandex|zoho|hey|qq|163|126|outlook\.com|hotmail\.com)\./i;
   var dlg=document.getElementById('pubDialog'); if(!dlg) return;
   var form=document.getElementById('pdForm'), err=document.getElementById('pdErr'), send=document.getElementById('pdSend'), link=document.getElementById('pdLink'), cur=null;
