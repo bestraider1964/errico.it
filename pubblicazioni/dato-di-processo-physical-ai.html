@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&/(^|\.)errico\.it$/.test(location.hostname)){location.replace("https://errico.it"+location.pathname+location.search+location.hash);}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Physical AI nella manifattura: il dato di processo | Paolo Errico</title>
+<meta name="description" content="Perché nelle PMI manifatturiere il limite della Physical AI è il dato di processo, non il modello: sei dimensioni, quattro pattern e una variante local-first.">
+<link rel="canonical" href="https://errico.it/pubblicazioni/dato-di-processo-physical-ai.html">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0B0D10">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="it_IT">
+<meta property="og:site_name" content="Paolo Errico">
+<meta property="og:url" content="https://errico.it/pubblicazioni/dato-di-processo-physical-ai.html">
+<meta property="og:title" content="Il dato di processo come fattore abilitante della Physical AI nella manifattura">
+<meta property="og:description" content="Perché nelle PMI manifatturiere il limite della Physical AI è il dato di processo, non il modello: sei dimensioni, quattro pattern e una variante local-first.">
+<meta property="og:image" content="https://errico.it/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://errico.it/pubblicazioni/dato-di-processo-physical-ai.html",
+   "url": "https://errico.it/pubblicazioni/dato-di-processo-physical-ai.html",
+   "name": "Il dato di processo come fattore abilitante della Physical AI nella manifattura",
+   "description": "Perché nelle PMI manifatturiere il limite della Physical AI è il dato di processo, non il modello: sei dimensioni, quattro pattern e una variante local-first.",
+   "inLanguage": "it",
+   "mainEntity": {
+    "@id": "https://errico.it/#paper-physical-ai"
+   },
+   "author": {
+    "@id": "https://errico.it/#paolo-errico"
+   }
+  },
+  {
+   "@type": "ScholarlyArticle",
+   "@id": "https://errico.it/#paper-physical-ai",
+   "name": "Il dato di processo come fattore abilitante della Physical AI nella manifattura",
+   "headline": "Il dato di processo come fattore abilitante della Physical AI nella manifattura",
+   "description": "Architetture di integrazione e una variante local-first per le PMI manifatturiere: perché robot e sistemi autonomi diventano utili in fabbrica solo quando possono attingere, in tempo reale, alla storia dei processi in cui lavorano.",
+   "author": {
+    "@id": "https://errico.it/#paolo-errico"
+   },
+   "datePublished": "2026-10-19",
+   "inLanguage": "it",
+   "url": "https://errico.it/pubblicazioni/dato-di-processo-physical-ai.html",
+   "image": "https://errico.it/pubblicazioni/copertina-physical-ai.jpg",
+   "genre": "Working paper",
+   "copyrightHolder": {
+    "@id": "https://errico.it/#paolo-errico"
+   },
+   "mainEntityOfPage": {
+    "@id": "https://errico.it/pubblicazioni/dato-di-processo-physical-ai.html"
+   }
+  },
+  {
+   "@type": "Person",
+   "@id": "https://errico.it/#paolo-errico",
+   "name": "Paolo Errico",
+   "url": "https://errico.it/",
+   "image": "https://errico.it/foto-paolo-errico.jpg",
+   "jobTitle": "CEO & Founder"
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://www.maxfone.it/#organization",
+   "name": "Maxfone srl Società Benefit",
+   "url": "https://www.maxfone.it"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Paolo Errico",
+     "item": "https://errico.it/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Pubblicazioni",
+     "item": "https://errico.it/#pubblicazioni"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Il dato di processo come fattore abilitante della Physical AI nella manifattura"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://errico.it/pubblicazioni/dato-di-processo-physical-ai.html#domande",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Una PMI può usare la Physical AI con macchine datate?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sì, a condizione di rendere disponibile il dato di processo. È il punto da cui partire quando gli impianti sono eterogenei e non connessi."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Da quale applicazione conviene iniziare?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Dai servizi ausiliari, come aria compressa, climatizzazione e refrigerazione: il rischio per la sicurezza è contenuto e il risultato si misura in termini energetici."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Il cloud va abbandonato?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. In un'architettura ibrida il nodo locale gestisce le decisioni ricorrenti, mentre il cloud resta il piano di apprendimento e interviene sui compiti più complessi."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0B0D10;
+    --bg-panel:#15181C;
+    --bg-panel-2:#1B1F24;
+    --line:#262B31;
+    --text:#EDEEF0;
+    --muted:#8B9198;
+    --accent:#E8A33D;
+    --accent-dim:#6B5630;
+    --data:#3D8FE8;
+    --radius:2px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:'Inter',sans-serif;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  ::selection{background:var(--accent);color:#0B0D10;}
+  h1,h2,h3{font-family:'Space Grotesk',sans-serif;font-weight:600;letter-spacing:-0.02em;}
+  .mono{font-family:'JetBrains Mono',monospace;}
+  a{color:inherit;text-decoration:none;}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 32px;}
+  @media(max-width:640px){.wrap{padding:0 20px;}}
+
+  /* focus visibility */
+  a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible{
+    outline:2px solid var(--accent);
+    outline-offset:3px;
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    *{animation-duration:0.01ms !important; animation-iteration-count:1 !important; transition-duration:0.01ms !important; scroll-behavior:auto !important;}
+  }
+
+  /* NAV */
+  header{
+    position:fixed;top:0;left:0;right:0;z-index:100;
+    background:rgba(11,13,16,0.85);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  nav{
+    max-width:1120px;margin:0 auto;padding:18px 32px;
+    display:flex;align-items:center;justify-content:space-between;
+  }
+  .logo{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:1.05rem;letter-spacing:0.02em;}
+  .logo span{color:var(--accent);}
+  .nav-links{display:flex;gap:32px;align-items:center;}
+  .nav-links a{font-size:0.88rem;color:var(--muted);transition:color .2s;}
+  .nav-links a:hover{color:var(--text);}
+  .nav-cta{
+    border:1px solid var(--accent);color:var(--accent) !important;
+    padding:8px 18px;border-radius:var(--radius);font-size:0.85rem;
+    transition:background .2s,color .2s;
+  }
+  .nav-cta:hover{background:var(--accent);color:#0B0D10 !important;}
+  .nav-toggle{display:none;background:none;border:none;color:var(--text);font-size:1.4rem;cursor:pointer;}
+  @media(max-width:780px){
+    .nav-links{
+      position:fixed;top:60px;left:0;right:0;
+      background:var(--bg-panel);border-bottom:1px solid var(--line);
+      flex-direction:column;align-items:flex-start;padding:24px 20px;gap:18px;
+      transform:translateY(-150%);transition:transform .3s ease;
+    }
+    .nav-links.open{transform:translateY(0);}
+    .nav-toggle{display:block;}
+  }
+
+  section{padding:120px 0;border-bottom:1px solid var(--line);}
+  .eyebrow{
+    font-size:0.78rem;color:var(--accent);letter-spacing:0.12em;text-transform:uppercase;
+    display:flex;align-items:center;gap:10px;margin-bottom:18px;
+  }
+  .eyebrow::before{content:'';width:24px;height:1px;background:var(--accent);}
+
+  .pub-dialog{grid-column:1/-1;border-top:1px solid var(--line);margin-top:8px;padding-top:22px;}
+  .pub-dialog[hidden]{display:none;}
+  .pub-dialog .pd-in{display:flex;flex-direction:column;gap:14px;max-width:560px;}
+  .pub-dialog .pd-form{display:flex;flex-direction:column;gap:14px;}
+  .pub-dialog h3{display:none;}
+  .pub-dialog .pd-sub{color:var(--muted);font-size:0.88rem;margin:0;}
+  .pub-dialog .pd-err{color:#ff8a7a;font-size:0.82rem;min-height:1em;margin:0;}
+  .pub-dialog .pd-row{display:flex;gap:14px;align-items:center;flex-wrap:wrap;}
+  .pub-dialog .pd-close{background:none;border:0;color:var(--muted);cursor:pointer;font-size:0.85rem;padding:0;}
+  .pub-dialog .pd-ok{display:none;flex-direction:column;gap:14px;}
+  .pub-dialog.done .pd-form{display:none;}
+  .pub-dialog.done .pd-ok{display:flex;}
+  @keyframes pdPulse{0%,100%{box-shadow:0 0 0 0 rgba(232,163,61,.75);transform:scale(1);}50%{box-shadow:0 0 0 12px rgba(232,163,61,0);transform:scale(1.06);}}
+  .pub-dialog.done #pdLink{animation:pdPulse 1.2s ease-in-out infinite;}
+  .pub-dialog.done #pdLink:hover{animation:none;}
+  @media (prefers-reduced-motion:reduce){.pub-dialog.done #pdLink{animation:none;}}
+  .pub-dialog .pd-done-t{margin:0;font-size:1.25rem;font-weight:600;color:var(--accent,#e0a84e);}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;padding:14px 26px;
+    border-radius:var(--radius);font-size:0.92rem;font-weight:500;
+    transition:transform .2s,background .2s,border-color .2s;
+  }
+  .btn-primary{background:var(--accent);color:#0B0D10;}
+  .btn-primary:hover{transform:translateY(-2px);}
+  .btn-ghost{border:1px solid var(--line);color:var(--text);}
+  .btn-ghost:hover{border-color:var(--accent);color:var(--accent);}
+  .field{display:flex;flex-direction:column;gap:8px;}
+  .field label{font-size:0.8rem;color:var(--muted);}
+  .consent{display:flex;gap:10px;align-items:flex-start;font-size:0.8rem;color:var(--muted);line-height:1.5;margin:4px 0 8px;}
+  .consent input{margin-top:3px;accent-color:var(--accent);flex:none;}
+  .consent a{color:var(--accent);}
+  .field input,.field textarea{
+    background:var(--bg-panel);border:1px solid var(--line);color:var(--text);
+    padding:13px 16px;border-radius:var(--radius);font-family:'Inter',sans-serif;font-size:0.95rem;
+    transition:border-color .2s;
+  }
+  .field input:focus,.field textarea:focus{border-color:var(--accent);outline:none;}
+  .field textarea{resize:vertical;min-height:120px;}
+  .footer-row{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;}
+  .footer-row p{color:var(--muted);font-size:0.82rem;}
+  .footer-links{display:flex;gap:20px;}
+  .footer-links a{color:var(--muted);font-size:0.82rem;}
+  .footer-links a:hover{color:var(--accent);}
+
+  main{padding-top:110px;}
+  section{padding:56px 0;}
+  .crumb{font-size:.78rem;color:var(--muted);margin-bottom:36px;}.crumb a:hover{color:var(--accent);}
+  .top{display:grid;grid-template-columns:1fr 300px;gap:56px;align-items:start;}
+  .top h1{font-size:clamp(1.9rem,4vw,2.8rem);line-height:1.15;margin-bottom:22px;}
+  .top .lead{color:#C9CCD0;font-size:1.08rem;margin-bottom:28px;}
+  .top img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 14px 40px rgba(0,0,0,.5);}
+  .meta{font-size:.8rem;color:var(--muted);margin-top:16px;}
+  .art>div{max-width:760px;}
+  .art h2{font-size:1.5rem;margin:0 0 16px;}.art>div+div{margin-top:52px;}
+  .art p,.art li{color:#C9CCD0;}.art p+p{margin-top:12px;}
+  .art ul,.art ol{padding-left:22px;}.art li{margin-bottom:10px;}.art li::marker{color:var(--accent);}
+  .art strong{color:var(--text);}
+  .key{border:1px solid var(--line);border-left:3px solid var(--accent);background:var(--bg-panel);padding:28px 30px;}
+  .key h2{font-size:1.15rem;}
+  .tw{overflow-x:auto;margin-top:16px;}table{width:100%;border-collapse:collapse;font-size:.93rem;}
+  th{text-align:left;color:var(--accent);font-weight:500;font-size:.8rem;}th,td{padding:12px 16px 12px 0;border-bottom:1px solid var(--line);vertical-align:top;}td{color:#C9CCD0;}td:first-child{color:var(--text);min-width:150px;}
+  .faq h3{font-size:1.02rem;margin:24px 0 6px;}
+  .nota{font-size:.82rem;}.nota p{color:var(--muted);}
+  .dl{border:1px solid var(--line);background:var(--bg-panel);padding:34px;max-width:760px;}
+  .dl h2{font-size:1.5rem;margin-bottom:10px;}.dl>p{color:var(--muted);margin-bottom:22px;}
+  .dl .pub-dialog{border-top:0;margin:0;padding:0;}
+  .altre a{display:block;padding:16px 0;border-bottom:1px solid var(--line);max-width:760px;}.altre a:hover{color:var(--accent);}
+  .altre h2{font-size:1.2rem;margin-bottom:10px;}
+  .ft{padding:32px 0;color:var(--muted);font-size:.82rem;}.ft .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;}.ft a:hover{color:var(--accent);}
+  @media(max-width:780px){.top{grid-template-columns:1fr;gap:32px;}.top img{max-width:220px;}.dl{padding:24px 20px;}.key{padding:22px 20px;}}
+</style>
+</head>
+<body>
+<header>
+  <nav>
+    <a href="/" class="logo">ERRICO<span>.</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Apri menu">☰</button>
+    <div class="nav-links" id="navLinks">
+      <a href="/#chi-sono">Chi sono</a>
+      <a href="/#imprenditori">Per imprenditori</a>
+      <a href="/#pubblicazioni">Pubblicazioni</a>
+      <a href="/#contatto" class="nav-cta">Contattami</a>
+    </div>
+  </nav>
+</header>
+<main>
+  <section>
+    <div class="wrap">
+      <p class="crumb mono"><a href="/">Home</a> / <a href="/#pubblicazioni">Pubblicazioni</a></p>
+      <div class="top">
+        <div>
+          <p class="eyebrow mono">Working paper · Ottobre 2026</p>
+          <h1>Il dato di processo come fattore abilitante della Physical AI nella manifattura</h1>
+          <p class="lead">La Physical AI sa come agire nel mondo fisico. Il dato di processo dice quando, perché e a quale costo farlo. Nelle PMI manifatturiere, con impianti eterogenei e spesso non connessi, il limite sta meno nei modelli e più nella scarsa disponibilità di questo dato.</p>
+          <a href="#scarica" class="btn btn-primary" data-pub="pai">Scarica il PDF (1,4 MB)</a>
+          <p class="meta">di Paolo Errico · gratuito, con email aziendale</p>
+        </div>
+        <img src="copertina-physical-ai.jpg" width="600" height="849" alt="Copertina: Il dato di processo come fattore abilitante della Physical AI nella manifattura">
+      </div>
+    </div>
+  </section>
+  <section>
+    <div class="wrap art">
+      <div class="key"><h2>In sintesi</h2><ul><li>Le principali piattaforme di Physical AI partono da simulazione e dati di progetto; il comportamento reale degli impianti ha ancora un ruolo marginale.</li><li>Il paper individua sei dimensioni del dato di processo rilevanti per la Physical AI.</li><li>Propone un'architettura con quattro pattern di integrazione tra dato, agenti AI, digital twin e robot.</li><li>Discute una variante local-first, in cui tenere il dato in azienda riduce anche latenza e costi.</li></ul></div>
+      <div><h2>Che cos'è la Physical AI</h2><p>Con Physical AI si intendono sistemi di intelligenza artificiale che percepiscono l'ambiente fisico, ne costruiscono una rappresentazione e agiscono su di esso: robot e cobot, macchine autonome, world model e digital twin capaci di apprendere dal campo.</p></div><div><h2>Le sei dimensioni del dato di processo</h2><div class="tw"><table><thead><tr><th scope="col">Dimensione</th><th scope="col">A che cosa serve</th></tr></thead><tbody><tr><td>Contesto operativo</td><td>Situare la decisione nello stato produttivo corrente</td></tr><tr><td>Eventi etichettati</td><td>Insegnare ai modelli a riconoscere anomalie e guasti</td></tr><tr><td>Storico di esercizio</td><td>Calibrare simulatori e digital twin sulla realtà</td></tr><tr><td>Indicatori di prestazione</td><td>Legare gli obiettivi al valore economico e ambientale</td></tr><tr><td>Canale di attuazione</td><td>Chiudere il ciclo tra percezione, decisione e azione</td></tr><tr><td>Interoperabilità</td><td>Rendere disponibile il dato di macchine di costruttori diversi</td></tr></tbody></table></div></div><div><h2>Quattro pattern di integrazione</h2><ol><li><strong>Contesto e memoria</strong>: gli agenti interrogano stato e storico dello stabilimento.</li><li><strong>Addestramento e calibrazione</strong>: eventi e interventi etichettati alimentano modelli e digital twin.</li><li><strong>Supervisione in anello chiuso</strong>: si trasmettono obiettivi e si misura l'esito; il controllo del moto resta a bordo macchina.</li><li><strong>Decisione in locale</strong>: un nodo in stabilimento esegue modelli e agenti vicino al campo.</li></ol></div><div><h2>Perché una variante local-first</h2><p>La telemetria è continua, le decisioni vicine al campo hanno tempi stretti e il dato di processo incorpora il know-how dell'azienda. Elaborarlo in locale protegge questa risorsa e riduce latenza e costi variabili. In cambio aumentano i costi fissi e la complessità di gestione: per questo l'architettura più equilibrata è ibrida.</p></div>
+      <div class="faq" id="domande"><h2>Domande frequenti</h2><h3>Una PMI può usare la Physical AI con macchine datate?</h3><p>Sì, a condizione di rendere disponibile il dato di processo. È il punto da cui partire quando gli impianti sono eterogenei e non connessi.</p><h3>Da quale applicazione conviene iniziare?</h3><p>Dai servizi ausiliari, come aria compressa, climatizzazione e refrigerazione: il rischio per la sicurezza è contenuto e il risultato si misura in termini energetici.</p><h3>Il cloud va abbandonato?</h3><p>No. In un'architettura ibrida il nodo locale gestisce le decisioni ricorrenti, mentre il cloud resta il piano di apprendimento e interviene sui compiti più complessi.</p></div>
+      <div class="nota"><p>Working paper con finalità divulgative e di ricerca. Le architetture descritte come varianti o direzioni di ricerca non sono funzionalità di prodotti disponibili.</p></div>
+    </div>
+  </section>
+  <section id="scarica">
+    <div class="wrap">
+      <div class="dl pub-card">
+        <h2>Scarica il documento completo</h2>
+        <p>Nel PDF trovi anche lo stato dell'arte, il confronto tra architetture, cinque scenari applicativi, le sfide tecniche e normative, l'agenda di ricerca e i riferimenti.</p>
+        <div class="pub-dialog" id="pubDialog" aria-labelledby="pdTitle">
+          <div class="pd-in">
+            <h3 id="pdTitle">Il dato di processo come fattore abilitante della Physical AI nella manifattura</h3>
+            <form class="pd-form" id="pdForm" novalidate>
+        <p class="pd-sub">Lascia la tua email aziendale per ricevere subito il documento.</p>
+        <div class="field"><label for="pdName">Nome e cognome</label><input type="text" id="pdName" name="Nome" autocomplete="name" required></div>
+        <div class="field"><label for="pdEmail">Email aziendale</label><input type="email" id="pdEmail" name="Email" autocomplete="email" required></div>
+        <div class="field"><label for="pdCompany">Azienda</label><input type="text" id="pdCompany" name="Azienda" autocomplete="organization" required></div>
+        <label class="consent"><input type="checkbox" id="pdPrivacy" required><span>Ho letto l'<a href="../privacy.html#download" target="_blank" rel="noopener">informativa privacy</a> e acconsento al trattamento dei miei dati per ricevere il documento.</span></label>
+        <label class="consent"><input type="checkbox" id="pdRecontact"><span>Facoltativo: acconsento a essere ricontattato da Paolo Errico sui temi del documento.</span></label>
+        <p class="pd-err" id="pdErr" role="alert"></p>
+        <div class="pd-row"><button type="submit" class="btn btn-primary" id="pdSend">Scarica il PDF</button></div>
+      </form>
+            <div class="pd-ok">
+              <p class="pd-done-t">✓ Grazie, il documento è pronto.</p>
+              <p class="pd-sub">Clicca il pulsante per aprirlo: potrai leggerlo e salvarlo.</p>
+              <div class="pd-row"><a class="btn btn-primary" id="pdLink" href="#" target="_blank" rel="noopener">Apri il PDF ↗</a></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="altre">
+    <div class="wrap">
+      <h2>Altre pubblicazioni</h2>
+      <a href="passaporto-digitale-batterie.html">Il passaporto digitale delle batterie →</a><a href="patto-per-l-energia.html">Il patto per l'energia →</a><a href="dati-ambientali-misurati.html">Dati ambientali misurati, non stimati →</a>
+    </div>
+  </section>
+</main>
+<footer class="ft"><div class="wrap"><span>© 2026 Paolo Errico. errico.it</span><span><a href="https://www.linkedin.com/in/erricopaolo" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.maxfone.it" target="_blank" rel="noopener">Maxfone</a> · <a href="../privacy.html">Privacy</a></span></div></footer>
+<script>document.getElementById('navToggle').addEventListener('click',function(){document.getElementById('navLinks').classList.toggle('open');});</script>
+<script>
+(function(){
+  var D={dpp:{t:"Il passaporto digitale delle batterie",f:"cHViYmxpY2F6aW9uaS9kL2I1MTBhYjA1N2FlZmRkZTQvRXJyaWNvLTIwMjYtSWwtcGFzc2Fwb3J0by1kaWdpdGFsZS1kZWxsZS1iYXR0ZXJpZS5wZGY="},patto:{t:"Il patto per l'energia",f:"cHViYmxpY2F6aW9uaS9kL2I1MTBhYjA1N2FlZmRkZTQvRXJyaWNvLTIwMjYtSWwtcGF0dG8tcGVyLWwtZW5lcmdpYS5wZGY="},pai:{t:"Il dato di processo come fattore abilitante della Physical AI nella manifattura",f:"cHViYmxpY2F6aW9uaS9kL2I1MTBhYjA1N2FlZmRkZTQvRXJyaWNvLTIwMjYtRGF0by1kaS1wcm9jZXNzby1QaHlzaWNhbC1BSS5wZGY="},hse:{t:"Dati ambientali misurati, non stimati",f:"cHViYmxpY2F6aW9uaS9kL2I1MTBhYjA1N2FlZmRkZTQvTWF4Zm9uZS1XaGl0ZS1QYXBlci1EYXRpLWFtYmllbnRhbGktbWlzdXJhdGkucGRm"}};
+  var FREE=/@(gmail|googlemail|yahoo|ymail|rocketmail|hotmail|outlook|live|msn|icloud|me|mac|aol|gmx|web|mail|email|libero|virgilio|alice|tim|tin|tiscali|fastwebnet|inwind|iol|katamail|blu|vodafone|teletu|aruba|proton|protonmail|pm|tutanota|tuta|yandex|zoho|hey|qq|163|126|outlook\.com|hotmail\.com)\./i;
+  var dlg=document.getElementById('pubDialog'); if(!dlg) return;
+  var form=document.getElementById('pdForm'), err=document.getElementById('pdErr'), send=document.getElementById('pdSend'), link=document.getElementById('pdLink'), cur='pai';
+  function url(k){return '../'+atob(D[k].f);}
+  function notify(data,k){
+    var fd=new FormData(); fd.append('access_key','0a09a9b5-7b4e-4f21-b8c9-b82a18506229'); fd.append('subject','Download da errico.it: '+D[k].t); fd.append('from_name','Sito errico.it');
+    fd.append('Documento',D[k].t); for(var n in data) fd.append(n,data[n]);
+    var u='https://api.web3forms.com/submit';
+    /* invio in background: il download non aspetta la risposta del servizio di notifica */
+    try{ fetch(u,{method:'POST',headers:{'Accept':'application/json'},keepalive:true,body:fd}).catch(function(){ try{navigator.sendBeacon(u,fd);}catch(e){} }); }
+    catch(e){ try{navigator.sendBeacon(u,fd);}catch(e2){} }
+  }
+  function go(k){ link.href=url(k); dlg.classList.add('done'); try{ dlg.querySelector('.pd-ok').scrollIntoView({block:'center'}); }catch(e){} setTimeout(function(){ try{ link.focus({preventScroll:true}); }catch(e){} },300); }
+  function open(k,btn){
+    var saved=null; try{saved=JSON.parse(localStorage.getItem('pubLead')||'null');}catch(e){}
+    cur=k; document.getElementById('pdTitle').textContent=D[k].t; err.textContent=''; dlg.classList.remove('done');
+    var card=btn.closest('.pub-card'); if(card && dlg.parentNode!==card) card.appendChild(dlg);
+    if(saved){ try{ form.Nome.value=saved.Nome||''; form.Email.value=saved.Email||''; form.Azienda.value=saved.Azienda||''; }catch(e){} }
+    dlg.hidden=false;
+    try{ dlg.scrollIntoView({block:'nearest',behavior:'smooth'}); }catch(e){}
+    setTimeout(function(){ try{ form.Nome.focus({preventScroll:true}); }catch(e){} },250);
+  }
+  document.querySelectorAll('[data-pub]').forEach(function(b){ b.addEventListener('click',function(e){e.preventDefault(); open(b.getAttribute('data-pub'),b);}); });
+  dlg.querySelectorAll('[data-close]').forEach(function(b){ b.addEventListener('click',function(){ dlg.hidden=true; }); });
+  form.addEventListener('submit',function(e){
+    e.preventDefault(); err.textContent='';
+    function bad(m){ err.textContent=m; try{ err.scrollIntoView({block:'center',behavior:'smooth'}); }catch(x){} }
+    var name=form.Nome.value.trim(), mail=form.Email.value.trim().toLowerCase(), comp=form.Azienda.value.trim();
+    if(!name||!comp){ bad('Compila nome e azienda.'); return; }
+    if(!/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(mail)){ bad('Inserisci un indirizzo email valido.'); return; }
+    if(FREE.test(mail)){ bad('Serve un indirizzo email aziendale: Gmail, Libero, Hotmail e simili non sono accettati.'); return; }
+    if(!document.getElementById('pdPrivacy').checked){ bad('Per scaricare il documento serve il consenso al trattamento dei dati.'); return; }
+    var data={'Nome':name,'Email':mail,'Azienda':comp,'Consenso privacy':'Sì','Consenso a essere ricontattato':document.getElementById('pdRecontact').checked?'Sì':'No'};
+    notify(data,cur);
+    try{localStorage.setItem('pubLead',JSON.stringify(data));}catch(e){}
+    go(cur);
+  });
+})();
+</script>
+</body>
+</html>
