@@ -305,6 +305,24 @@
    "url": "https://errico.it/#pubblicazioni",
    "image": "https://errico.it/pubblicazioni/copertina-patto-energia.jpg",
    "genre": "White paper"
+  },
+  {
+   "@type": "Report",
+   "@id": "https://errico.it/#white-paper-passaporto-batterie",
+   "name": "Il passaporto digitale delle batterie",
+   "headline": "Il passaporto digitale delle batterie",
+   "description": "Guida per chi costruisce, assembla e rifabbrica batterie industriali: chi è obbligato dal 18 febbraio 2027, quali dati servono, dove si blocca una PMI e come prepararsi in sei passi.",
+   "author": {
+    "@id": "https://errico.it/#paolo-errico"
+   },
+   "publisher": {
+    "@id": "https://www.maxfone.it/#organization"
+   },
+   "datePublished": "2026-12-23",
+   "inLanguage": "it",
+   "url": "https://errico.it/#pubblicazioni",
+   "image": "https://errico.it/pubblicazioni/copertina-passaporto-batterie.jpg",
+   "genre": "White paper"
   }
  ]
 }
@@ -923,9 +941,18 @@
     <div class="wrap">
       <p class="eyebrow mono">PUBBLICAZIONI</p>
       <h2 style="font-size:1.9rem;margin-bottom:12px;">Quello che ho messo per iscritto.</h2>
-      <p style="color:var(--muted);max-width:600px;margin-bottom:40px;">Working paper e white paper su dati di processo, intelligenza artificiale, energia e sostenibilità nella manifattura. Si scaricano gratuitamente lasciando un'email aziendale.</p>
+      <p style="color:var(--muted);max-width:600px;margin-bottom:40px;">Working paper e white paper su dati di processo, intelligenza artificiale, energia, sostenibilità e passaporto digitale nella manifattura. Si scaricano gratuitamente lasciando un'email aziendale.</p>
       <div class="pub-grid reveal">
-        <article class="pub-card pub-new">
+        <article class="pub-card">
+          <a class="pub-cover" href="#pubblicazioni" data-pub="dpp"><img src="pubblicazioni/copertina-passaporto-batterie.jpg" width="600" height="849" loading="lazy" decoding="async" alt="Copertina: Il passaporto digitale delle batterie"></a>
+          <div>
+            <span class="pub-type mono">White paper · Dicembre 2026</span>
+            <h3>Il passaporto digitale delle batterie</h3>
+            <p>Guida per chi costruisce, assembla e rifabbrica batterie industriali: chi è obbligato dal 18 febbraio 2027, quali dati servono, dove si blocca una PMI e come prepararsi in sei passi.</p>
+            <button type="button" class="pub-dl" data-pub="dpp">Scarica il PDF (2,3 MB) ↓</button>
+          </div>
+        </article>
+        <article class="pub-card">
           <a class="pub-cover" href="#pubblicazioni" data-pub="patto"><img src="pubblicazioni/copertina-patto-energia.jpg" width="600" height="850" loading="lazy" decoding="async" alt="Copertina: Il patto per l'energia"></a>
           <div>
             <span class="pub-type mono">White paper · Dicembre 2026</span>
@@ -1513,7 +1540,7 @@
 </script>
 <script>
 (function(){
-  var D={patto:{t:"Il patto per l'energia",f:"cHViYmxpY2F6aW9uaS9kL2I1MTBhYjA1N2FlZmRkZTQvRXJyaWNvLTIwMjYtSWwtcGF0dG8tcGVyLWwtZW5lcmdpYS5wZGY="},pai:{t:"Il dato di processo come fattore abilitante della Physical AI nella manifattura",f:"cHViYmxpY2F6aW9uaS9kL2I1MTBhYjA1N2FlZmRkZTQvRXJyaWNvLTIwMjYtRGF0by1kaS1wcm9jZXNzby1QaHlzaWNhbC1BSS5wZGY="},hse:{t:"Dati ambientali misurati, non stimati",f:"cHViYmxpY2F6aW9uaS9kL2I1MTBhYjA1N2FlZmRkZTQvTWF4Zm9uZS1XaGl0ZS1QYXBlci1EYXRpLWFtYmllbnRhbGktbWlzdXJhdGkucGRm"}};
+  var D={dpp:{t:"Il passaporto digitale delle batterie",f:"cHViYmxpY2F6aW9uaS9kL2I1MTBhYjA1N2FlZmRkZTQvRXJyaWNvLTIwMjYtSWwtcGFzc2Fwb3J0by1kaWdpdGFsZS1kZWxsZS1iYXR0ZXJpZS5wZGY="},patto:{t:"Il patto per l'energia",f:"cHViYmxpY2F6aW9uaS9kL2I1MTBhYjA1N2FlZmRkZTQvRXJyaWNvLTIwMjYtSWwtcGF0dG8tcGVyLWwtZW5lcmdpYS5wZGY="},pai:{t:"Il dato di processo come fattore abilitante della Physical AI nella manifattura",f:"cHViYmxpY2F6aW9uaS9kL2I1MTBhYjA1N2FlZmRkZTQvRXJyaWNvLTIwMjYtRGF0by1kaS1wcm9jZXNzby1QaHlzaWNhbC1BSS5wZGY="},hse:{t:"Dati ambientali misurati, non stimati",f:"cHViYmxpY2F6aW9uaS9kL2I1MTBhYjA1N2FlZmRkZTQvTWF4Zm9uZS1XaGl0ZS1QYXBlci1EYXRpLWFtYmllbnRhbGktbWlzdXJhdGkucGRm"}};
   var FREE=/@(gmail|googlemail|yahoo|ymail|rocketmail|hotmail|outlook|live|msn|icloud|me|mac|aol|gmx|web|mail|email|libero|virgilio|alice|tim|tin|tiscali|fastwebnet|inwind|iol|katamail|blu|vodafone|teletu|aruba|proton|protonmail|pm|tutanota|tuta|yandex|zoho|hey|qq|163|126|outlook\.com|hotmail\.com)\./i;
   var dlg=document.getElementById('pubDialog'); if(!dlg) return;
   var form=document.getElementById('pdForm'), err=document.getElementById('pdErr'), send=document.getElementById('pdSend'), link=document.getElementById('pdLink'), cur=null;

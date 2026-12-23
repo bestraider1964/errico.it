@@ -23,6 +23,7 @@ Dati di processo e decisioni d'impresa; dal sapersi adattare al saper anticipare
 - Partnership tecnologiche su manifattura, energia e filiere agroalimentari
 
 ## Pubblicazioni
+- [Il passaporto digitale delle batterie](https://errico.it/#pubblicazioni) — white paper per chi costruisce, assembla e rifabbrica batterie industriali, dicembre 2026
 - [Il patto per l'energia. Conoscere il profilo dei consumi per governare il costo dell'energia](https://errico.it/#pubblicazioni) — white paper per le PMI manifatturiere, dicembre 2026
 - [Il dato di processo come fattore abilitante della Physical AI nella manifattura](https://errico.it/#pubblicazioni) — working paper, ottobre 2026
 - [Dati ambientali misurati, non stimati](https://errico.it/#pubblicazioni) — white paper per HSE ed energy manager, dicembre 2026
